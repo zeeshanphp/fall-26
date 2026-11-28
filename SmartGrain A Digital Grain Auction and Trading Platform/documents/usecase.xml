@@ -1,0 +1,165 @@
+
+<mxfile host="app.diagrams.net" modified="2026-11-26T09:00:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="smartgrain-usecase" name="SmartGrain Use Case Diagram">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- System Boundary -->
+        <mxCell id="system" value="SmartGrain - Online Grain Trading System" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1a73e8;strokeWidth=2;fontStyle=1;fontSize=20;verticalAlign=top;spacingTop=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="40" width="1050" height="950" as="geometry"/>
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="supplier" value="Supplier" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="70" y="210" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="buyer" value="Buyer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="70" y="490" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="wholesaler" value="Wholesaler" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="70" y="760" width="60" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin" value="Administrator" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="450" width="70" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- Authentication -->
+        <mxCell id="uc1" value="Register / Login" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="80" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc2" value="Role-Based Dashboard" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="580" y="80" width="190" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Supplier Use Cases -->
+        <mxCell id="uc3" value="Manage Grain Lots" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="330" y="190" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc4" value="Create &amp; Schedule Auction" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="570" y="190" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc5" value="Review Winning Bid" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="850" y="190" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc6" value="Finalize Transaction" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="190" width="180" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Buyer and Wholesaler Use Cases -->
+        <mxCell id="uc7" value="Search &amp; Filter Grains" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="330" y="330" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc8" value="View Grain Details" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="570" y="330" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc9" value="View Active Auctions" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="330" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc10" value="View Interactive Auction Chart" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="330" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc11" value="Place Bid" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="450" width="160" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc12" value="View Bidding History" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="570" y="450" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc13" value="Upload Paid Bank Receipt" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="820" y="450" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc14" value="Place COD Order" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="450" width="180" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc15" value="Rate &amp; Give Feedback" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="570" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc16" value="View Notifications" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="600" y="570" width="180" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- Administrator Use Cases -->
+        <mxCell id="uc17" value="Manage Users" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="710" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc18" value="Manage Categories &amp; Quality" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="580" y="710" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc19" value="Validate / Supervise Auctions" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="860" y="710" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc20" value="Verify Payment Receipt" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="710" width="190" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc21" value="Manage Orders &amp; Transactions" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="350" y="830" width="230" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc22" value="Manage Reported Activities" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="830" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc23" value="Generate Reports &amp; Analytics" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="920" y="830" width="230" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc24" value="Manage Notifications" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="620" y="920" width="190" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Authentication Associations -->
+        <mxCell id="e1" edge="1" parent="1" source="supplier" target="uc1" style="endArrow=none;html=1;"/>
+        <mxCell id="e2" edge="1" parent="1" source="buyer" target="uc1" style="endArrow=none;html=1;"/>
+        <mxCell id="e3" edge="1" parent="1" source="wholesaler" target="uc1" style="endArrow=none;html=1;"/>
+        <mxCell id="e4" edge="1" parent="1" source="admin" target="uc1" style="endArrow=none;html=1;"/>
+        <mxCell id="e5" edge="1" parent="1" source="supplier" target="uc2" style="endArrow=none;html=1;"/>
+        <mxCell id="e6" edge="1" parent="1" source="buyer" target="uc2" style="endArrow=none;html=1;"/>
+        <mxCell id="e7" edge="1" parent="1" source="wholesaler" target="uc2" style="endArrow=none;html=1;"/>
+        <mxCell id="e8" edge="1" parent="1" source="admin" target="uc2" style="endArrow=none;html=1;"/>
+
+        <!-- Supplier Associations -->
+        <mxCell id="e9" edge="1" parent="1" source="supplier" target="uc3" style="endArrow=none;html=1;"/>
+        <mxCell id="e10" edge="1" parent="1" source="supplier" target="uc4" style="endArrow=none;html=1;"/>
+        <mxCell id="e11" edge="1" parent="1" source="supplier" target="uc5" style="endArrow=none;html=1;"/>
+        <mxCell id="e12" edge="1" parent="1" source="supplier" target="uc6" style="endArrow=none;html=1;"/>
+
+        <!-- Buyer Associations -->
+        <mxCell id="e13" edge="1" parent="1" source="buyer" target="uc7" style="endArrow=none;html=1;"/>
+        <mxCell id="e14" edge="1" parent="1" source="buyer" target="uc8" style="endArrow=none;html=1;"/>
+        <mxCell id="e15" edge="1" parent="1" source="buyer" target="uc9" style="endArrow=none;html=1;"/>
+        <mxCell id="e16" edge="1" parent="1" source="buyer" target="uc10" style="endArrow=none;html=1;"/>
+        <mxCell id="e17" edge="1" parent="1" source="buyer" target="uc11" style="endArrow=none;html=1;"/>
+        <mxCell id="e18" edge="1" parent="1" source="buyer" target="uc12" style="endArrow=none;html=1;"/>
+        <mxCell id="e19" edge="1" parent="1" source="buyer" target="uc13" style="endArrow=none;html=1;"/>
+        <mxCell id="e20" edge="1" parent="1" source="buyer" target="uc14" style="endArrow=none;html=1;"/>
+        <mxCell id="e21" edge="1" parent="1" source="buyer" target="uc15" style="endArrow=none;html=1;"/>
+        <mxCell id="e22" edge="1" parent="1" source="buyer" target="uc16" style="endArrow=none;html=1;"/>
+
+        <!-- Wholesaler Associations -->
+        <mxCell id="e23" edge="1" parent="1" source="wholesaler" target="uc7" style="endArrow=none;html=1;"/>
+        <mxCell id="e24" edge="1" parent="1" source="wholesaler" target="uc8" style="endArrow=none;html=1;"/>
+        <mxCell id="e25" edge="1" parent="1" source="wholesaler" target="uc9" style="endArrow=none;html=1;"/>
+        <mxCell id="e26" edge="1" parent="1" source="wholesaler" target="uc10" style="endArrow=none;html=1;"/>
+        <mxCell id="e27" edge="1" parent="1" source="wholesaler" target="uc11" style="endArrow=none;html=1;"/>
+        <mxCell id="e28" edge="1" parent="1" source="wholesaler" target="uc12" style="endArrow=none;html=1;"/>
+        <mxCell id="e29" edge="1" parent="1" source="wholesaler" target="uc13" style="endArrow=none;html=1;"/>
+        <mxCell id="e30" edge="1" parent="1" source="wholesaler" target="uc14" style="endArrow=none;html=1;"/>
+        <mxCell id="e31" edge="1" parent="1" source="wholesaler" target="uc15" style="endArrow=none;html=1;"/>
+        <mxCell id="e32" edge="1" parent="1" source="wholesaler" target="uc16" style="endArrow=none;html=1;"/>
+
+        <!-- Administrator Associations -->
+        <mxCell id="e33" edge="1" parent="1" source="admin" target="uc17" style="endArrow=none;html=1;"/>
+        <mxCell id="e34" edge="1" parent="1" source="admin" target="uc18" style="endArrow=none;html=1;"/>
+        <mxCell id="e35" edge="1" parent="1" source="admin" target="uc19" style="endArrow=none;html=1;"/>
+        <mxCell id="e36" edge="1" parent="1" source="admin" target="uc20" style="endArrow=none;html=1;"/>
+        <mxCell id="e37" edge="1" parent="1" source="admin" target="uc21" style="endArrow=none;html=1;"/>
+        <mxCell id="e38" edge="1" parent="1" source="admin" target="uc22" style="endArrow=none;html=1;"/>
+        <mxCell id="e39" edge="1" parent="1" source="admin" target="uc23" style="endArrow=none;html=1;"/>
+        <mxCell id="e40" edge="1" parent="1" source="admin" target="uc24" style="endArrow=none;html=1;"/>
+
+        <!-- Relationships -->
+        <mxCell id="e41" value="&lt;&lt;include&gt;&gt;" edge="1" parent="1" source="uc4" target="uc19" style="dashed=1;endArrow=open;html=1;fontSize=11;"/>
+        <mxCell id="e42" value="&lt;&lt;include&gt;&gt;" edge="1" parent="1" source="uc13" target="uc20" style="dashed=1;endArrow=open;html=1;fontSize=11;"/>
+        <mxCell id="e43" value="&lt;&lt;include&gt;&gt;" edge="1" parent="1" source="uc11" target="uc12" style="dashed=1;endArrow=open;html=1;fontSize=11;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
