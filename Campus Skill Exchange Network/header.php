@@ -12,7 +12,7 @@ session_start();
 <body class="bg-light">
 	<nav class="navbar navbar-expand navbar-dark shadow-sm" style="background-color: #1f1d18; border-bottom: 3px solid #ffc107;">
 		<div class="container">
-			<a class="navbar-brand fw-bold fs-4 text-white" href="index.php">
+			<a class="navbar-brand fw-bold fs-4 text-white" href="home.php">
 				Tutors <span class="text-warning">Hut</span>
 			</a>
 			<div class="ms-auto">

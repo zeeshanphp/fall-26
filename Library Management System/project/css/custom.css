@@ -1,0 +1,424 @@
+/* =========================================================
+   Library Management System - Complete Bootstrap Theme Override
+   Load this file AFTER bootstrap.min.css
+   ========================================================= */
+
+:root {
+	/* Custom Library Palette */
+	--lib-primary: #1e3a5f; /* Deep Navy */
+	--lib-primary-hover: #152a46;
+	--lib-primary-soft: #e2e8f0;
+
+	--lib-secondary: #475569; /* Slate Gray */
+	--lib-secondary-hover: #334155;
+	--lib-secondary-soft: #f1f5f9;
+
+	--lib-success: #16a34a; /* Emerald Green */
+	--lib-success-hover: #15803d;
+	--lib-success-soft: #dcfce7;
+
+	--lib-warning: #d97706; /* Warm Amber */
+	--lib-warning-hover: #b45309;
+	--lib-warning-soft: #fef3c7;
+
+	--lib-danger: #dc2626; /* Crimson Red */
+	--lib-danger-hover: #b91c1c;
+	--lib-danger-soft: #fee2e2;
+
+	--lib-info: #0284c7; /* Sky Blue */
+	--lib-info-hover: #0369a1;
+	--lib-info-soft: #e0f2fe;
+
+	--lib-light: #f8f9fa; /* Soft Off-White */
+	--lib-dark: #0f172a; /* Midnight Slate */
+	--lib-dark-hover: #1e293b;
+	--lib-surface: #ffffff;
+	--lib-text: #1e293b;
+	--lib-border: #e2e8f0;
+
+	/* Bootstrap 5 CSS Variables Override */
+	--bs-primary: var(--lib-primary);
+	--bs-primary-rgb: 30, 58, 95;
+	--bs-secondary: var(--lib-secondary);
+	--bs-secondary-rgb: 71, 85, 105;
+	--bs-success: var(--lib-success);
+	--bs-success-rgb: 22, 163, 74;
+	--bs-warning: var(--lib-warning);
+	--bs-warning-rgb: 217, 119, 6;
+	--bs-danger: var(--lib-danger);
+	--bs-danger-rgb: 220, 38, 38;
+	--bs-info: var(--lib-info);
+	--bs-info-rgb: 2, 132, 199;
+	--bs-light: var(--lib-light);
+	--bs-light-rgb: 248, 249, 250;
+	--bs-dark: var(--lib-dark);
+	--bs-dark-rgb: 15, 23, 42;
+
+	--bs-body-bg: var(--lib-light);
+	--bs-body-color: var(--lib-text);
+	--bs-border-color: var(--lib-border);
+	--bs-link-color: var(--lib-primary);
+	--bs-link-hover-color: var(--lib-primary-hover);
+}
+
+body {
+	background-color: var(--lib-light) !important;
+	color: var(--lib-text) !important;
+}
+
+/* =========================================================
+   1. BACKGROUND COLORS (.bg-*)
+   ========================================================= */
+.bg-primary {
+	background-color: var(--lib-primary) !important;
+	color: #ffffff !important;
+}
+.bg-secondary {
+	background-color: var(--lib-secondary) !important;
+	color: #ffffff !important;
+}
+.bg-success {
+	background-color: var(--lib-success) !important;
+	color: #ffffff !important;
+}
+.bg-warning {
+	background-color: var(--lib-warning) !important;
+	color: #ffffff !important;
+}
+.bg-danger {
+	background-color: var(--lib-danger) !important;
+	color: #ffffff !important;
+}
+.bg-info {
+	background-color: var(--lib-info) !important;
+	color: #ffffff !important;
+}
+.bg-light {
+	background-color: var(--lib-light) !important;
+	color: var(--lib-text) !important;
+}
+.bg-dark {
+	background-color: var(--lib-dark) !important;
+	color: #ffffff !important;
+}
+
+/* =========================================================
+   2. TEXT COLORS (.text-*)
+   ========================================================= */
+.text-primary {
+	color: var(--lib-primary) !important;
+}
+.text-secondary {
+	color: var(--lib-secondary) !important;
+}
+.text-success {
+	color: var(--lib-success) !important;
+}
+.text-warning {
+	color: var(--lib-warning) !important;
+}
+.text-danger {
+	color: var(--lib-danger) !important;
+}
+.text-info {
+	color: var(--lib-info) !important;
+}
+.text-dark {
+	color: var(--lib-dark) !important;
+}
+.text-light {
+	color: var(--lib-light) !important;
+}
+
+/* =========================================================
+   3. BORDER COLORS (.border-*)
+   ========================================================= */
+.border-primary {
+	border-color: var(--lib-primary) !important;
+}
+.border-secondary {
+	border-color: var(--lib-secondary) !important;
+}
+.border-success {
+	border-color: var(--lib-success) !important;
+}
+.border-warning {
+	border-color: var(--lib-warning) !important;
+}
+.border-danger {
+	border-color: var(--lib-danger) !important;
+}
+.border-info {
+	border-color: var(--lib-info) !important;
+}
+.border-dark {
+	border-color: var(--lib-dark) !important;
+}
+.border-light {
+	border-color: var(--lib-border) !important;
+}
+
+/* =========================================================
+   4. SOLID BUTTONS (.btn-*)
+   ========================================================= */
+.btn-primary {
+	background-color: var(--lib-primary) !important;
+	border-color: var(--lib-primary) !important;
+	color: #ffffff !important;
+}
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+	background-color: var(--lib-primary-hover) !important;
+	border-color: var(--lib-primary-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-secondary {
+	background-color: var(--lib-secondary) !important;
+	border-color: var(--lib-secondary) !important;
+	color: #ffffff !important;
+}
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:active {
+	background-color: var(--lib-secondary-hover) !important;
+	border-color: var(--lib-secondary-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-success {
+	background-color: var(--lib-success) !important;
+	border-color: var(--lib-success) !important;
+	color: #ffffff !important;
+}
+.btn-success:hover,
+.btn-success:focus,
+.btn-success:active {
+	background-color: var(--lib-success-hover) !important;
+	border-color: var(--lib-success-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-warning {
+	background-color: var(--lib-warning) !important;
+	border-color: var(--lib-warning) !important;
+	color: #ffffff !important;
+}
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:active {
+	background-color: var(--lib-warning-hover) !important;
+	border-color: var(--lib-warning-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-danger {
+	background-color: var(--lib-danger) !important;
+	border-color: var(--lib-danger) !important;
+	color: #ffffff !important;
+}
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-danger:active {
+	background-color: var(--lib-danger-hover) !important;
+	border-color: var(--lib-danger-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-info {
+	background-color: var(--lib-info) !important;
+	border-color: var(--lib-info) !important;
+	color: #ffffff !important;
+}
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active {
+	background-color: var(--lib-info-hover) !important;
+	border-color: var(--lib-info-hover) !important;
+	color: #ffffff !important;
+}
+
+.btn-dark {
+	background-color: var(--lib-dark) !important;
+	border-color: var(--lib-dark) !important;
+	color: #ffffff !important;
+}
+.btn-dark:hover,
+.btn-dark:focus,
+.btn-dark:active {
+	background-color: var(--lib-dark-hover) !important;
+	border-color: var(--lib-dark-hover) !important;
+	color: #ffffff !important;
+}
+
+/* =========================================================
+   5. OUTLINE BUTTONS (.btn-outline-*)
+   ========================================================= */
+.btn-outline-primary {
+	color: var(--lib-primary) !important;
+	border-color: var(--lib-primary) !important;
+}
+.btn-outline-primary:hover {
+	background-color: var(--lib-primary) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-secondary {
+	color: var(--lib-secondary) !important;
+	border-color: var(--lib-secondary) !important;
+}
+.btn-outline-secondary:hover {
+	background-color: var(--lib-secondary) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-success {
+	color: var(--lib-success) !important;
+	border-color: var(--lib-success) !important;
+}
+.btn-outline-success:hover {
+	background-color: var(--lib-success) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-warning {
+	color: var(--lib-warning) !important;
+	border-color: var(--lib-warning) !important;
+}
+.btn-outline-warning:hover {
+	background-color: var(--lib-warning) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-danger {
+	color: var(--lib-danger) !important;
+	border-color: var(--lib-danger) !important;
+}
+.btn-outline-danger:hover {
+	background-color: var(--lib-danger) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-info {
+	color: var(--lib-info) !important;
+	border-color: var(--lib-info) !important;
+}
+.btn-outline-info:hover {
+	background-color: var(--lib-info) !important;
+	color: #ffffff !important;
+}
+
+.btn-outline-dark {
+	color: var(--lib-dark) !important;
+	border-color: var(--lib-dark) !important;
+}
+.btn-outline-dark:hover {
+	background-color: var(--lib-dark) !important;
+	color: #ffffff !important;
+}
+
+/* =========================================================
+   6. ALERTS (.alert-*)
+   ========================================================= */
+.alert-primary {
+	background-color: var(--lib-primary-soft) !important;
+	border-color: var(--lib-primary) !important;
+	color: var(--lib-primary) !important;
+}
+.alert-secondary {
+	background-color: var(--lib-secondary-soft) !important;
+	border-color: var(--lib-secondary) !important;
+	color: var(--lib-secondary) !important;
+}
+.alert-success {
+	background-color: var(--lib-success-soft) !important;
+	border-color: var(--lib-success) !important;
+	color: var(--lib-success-hover) !important;
+}
+.alert-warning {
+	background-color: var(--lib-warning-soft) !important;
+	border-color: var(--lib-warning) !important;
+	color: var(--lib-warning-hover) !important;
+}
+.alert-danger {
+	background-color: var(--lib-danger-soft) !important;
+	border-color: var(--lib-danger) !important;
+	color: var(--lib-danger-hover) !important;
+}
+.alert-info {
+	background-color: var(--lib-info-soft) !important;
+	border-color: var(--lib-info) !important;
+	color: var(--lib-info-hover) !important;
+}
+.alert-dark {
+	background-color: #e2e8f0 !important;
+	border-color: var(--lib-dark) !important;
+	color: var(--lib-dark) !important;
+}
+
+/* =========================================================
+   7. TABLES, CARDS, LINKS & FORM FOCUS
+   ========================================================= */
+.table-primary {
+	background-color: var(--lib-primary-soft) !important;
+	color: var(--lib-dark) !important;
+}
+.table-secondary {
+	background-color: var(--lib-secondary-soft) !important;
+	color: var(--lib-dark) !important;
+}
+.table-warning {
+	background-color: var(--lib-warning-soft) !important;
+	color: var(--lib-dark) !important;
+}
+.table-danger {
+	background-color: var(--lib-danger-soft) !important;
+	color: var(--lib-dark) !important;
+}
+.table-info {
+	background-color: var(--lib-info-soft) !important;
+	color: var(--lib-dark) !important;
+}
+.table-dark {
+	background-color: var(--lib-dark) !important;
+	color: #ffffff !important;
+}
+
+.table thead th {
+	background-color: var(--lib-primary) !important;
+	color: #ffffff !important;
+	border-color: var(--lib-primary-hover) !important;
+}
+
+.card {
+	background-color: var(--lib-surface);
+	border-color: var(--lib-border);
+}
+
+a {
+	color: var(--lib-primary);
+}
+a:hover {
+	color: var(--lib-primary-hover);
+}
+
+.form-control:focus,
+.form-select:focus {
+	border-color: var(--lib-primary) !important;
+	box-shadow: 0 0 0 0.2rem rgba(30, 58, 95, 0.2) !important;
+}
+/* Normal list items */
+li {
+	transition:
+		background-color 0.2s ease,
+		color 0.2s ease,
+		border-color 0.2s ease;
+}
+
+/* Hover state */
+li:hover {
+	background-color: var(--lib-dark);
+	color: var(--lib-dark);
+}
+
